@@ -26,6 +26,7 @@
 		<li>void.charactereditor</li>
 		<li>danielwedemeyer.generipper</li>
 		<li>hobtook.tradeui</li>
+		<li>amch.eragon.hcgenefabrication</li>
 	</loadAfter>
 	<incompatibleWith>
 		<li>rimworld.randomcoughdrop.geneassistant</li>
@@ -41,7 +42,7 @@ Features:
 - Counter of filled and total genepack slots in the Gene Assembler inspect pane.
 - Smart genepack sorting (singles first, ordered by complexity and metabolic impact).
 - Option to prevent selling genepacks directly from powered genebanks.
-- Built-in compatibility with Character Editor, Generipper, and Trade UI Revisited.
+- Built-in compatibility with Character Editor, Generipper, Trade UI Revisited, and Gene Fabrication.
 
 Changes over the original mod:
 - Full localization support (English and Russian included).
@@ -68,7 +69,7 @@ Credits:
 - Отображение заполненных и общих слотов генбанков в панели осмотра сборщика генов.
 - Умная сортировка генопаков (одиночные первыми, далее по сложности и метаболизму).
 - Защита от случайной продажи генопаков напрямую из генбанков.
-- Совместимость с Character Editor, Generipper и Trade UI Revisited.
+- Совместимость с Character Editor, Generipper, Trade UI Revisited и Gene Fabrication.
 
 Изменения относительно оригинала:
 - Вынесены все строки интерфейса в файлы локализации (английский и русский).

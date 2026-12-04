@@ -20,6 +20,7 @@ namespace RandomsGeneAssistantI18n
             PatchTradeUIRevisited.HandlePatch(harmony);
             PatchGeneripperUI.HandlePatch(harmony);
             PatchCharacterEditor.HandlePatch(harmony);
+            PatchGeneFabrication.HandlePatch(harmony);
         }
 
         public override void DoSettingsWindowContents(Rect inRect)

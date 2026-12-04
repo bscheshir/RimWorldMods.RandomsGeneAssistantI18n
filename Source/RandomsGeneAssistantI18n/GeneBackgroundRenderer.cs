@@ -8,14 +8,15 @@ namespace RandomsGeneAssistantI18n
 {
     public static class GeneBackgroundRenderer
     {
-        public static bool TryDrawGeneDefBackground(GeneDef gene, Rect geneRect)
+        public static bool TryGetGeneBackgroundColor(GeneDef gene, out Color color)
         {
+            color = default;
             if (gene == null)
             {
                 return false;
             }
 
-            Map map = Find.CurrentMap;
+            Map map = Find.CurrentMap ?? Find.AnyPlayerHomeMap;
             if (map == null || !map.IsPlayerHome)
             {
                 return false;
@@ -29,7 +30,16 @@ namespace RandomsGeneAssistantI18n
             }
 
             GeneAcquisitionState state = GeneQueryUtility.EvaluateGeneState(gene, banks);
-            Color color = GetColorForState(state);
+            color = GetColorForState(state);
+            return true;
+        }
+
+        public static bool TryDrawGeneDefBackground(GeneDef gene, Rect geneRect)
+        {
+            if (!TryGetGeneBackgroundColor(gene, out Color color))
+            {
+                return false;
+            }
 
             GUI.BeginGroup(geneRect);
             Rect localRect = geneRect.AtZero();
@@ -40,6 +50,22 @@ namespace RandomsGeneAssistantI18n
             GUI.EndGroup();
 
             return true;
+        }
+
+        public static void DrawGeneOverlayRect(GeneDef gene, Rect rect, bool drawBorder = false)
+        {
+            if (!TryGetGeneBackgroundColor(gene, out Color color))
+            {
+                return;
+            }
+
+            Widgets.DrawBoxSolid(rect, color);
+            if (drawBorder)
+            {
+                GUI.color = RandomsGeneAssistantMod.Settings.GeneBorderColor;
+                Widgets.DrawBox(rect);
+                GUI.color = Color.white;
+            }
         }
 
         public static void DrawTradableGenepackBackground(Rect rect, Tradeable trad)
