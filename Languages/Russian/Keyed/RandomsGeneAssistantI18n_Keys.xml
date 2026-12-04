@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- Настройки мода -->
+	<RGA_SettingsCategory>Random's Gene Assistant (i18n)</RGA_SettingsCategory>
+	<RGA_Setting_OverrideSorting>Переопределить сортировку ксеногенов</RGA_Setting_OverrideSorting>
+	<RGA_Setting_OverrideSorting_Desc>Сортирует генопаки в сборщике генов по самому значимому гену в наборе, а не по первому в списке.</RGA_Setting_OverrideSorting_Desc>
+	<RGA_Setting_SinglesFirst>Одиночные генопаки первыми</RGA_Setting_SinglesFirst>
+	<RGA_Setting_SinglesFirst_Desc>Отображает генопаки с одним геном в начале списка в сборщике генов.</RGA_Setting_SinglesFirst_Desc>
+	<RGA_Setting_BackgroundSaturation>Насыщенность фона: {0}%</RGA_Setting_BackgroundSaturation>
+	<RGA_Setting_AlternateColors>Альтернативная цветовая схема</RGA_Setting_AlternateColors>
+	<RGA_Setting_AlternateColors_Desc>Включает альтернативную палитру подсветки генов (для дальтоников).</RGA_Setting_AlternateColors_Desc>
+	<RGA_Setting_SellFromGeneBanks>Продажа из генбанков</RGA_Setting_SellFromGeneBanks>
+	<RGA_Setting_SellFromGeneBanks_Desc>Разрешает продавать генопаки напрямую из подключённых генбанков.</RGA_Setting_SellFromGeneBanks_Desc>
+
+	<!-- Панель осмотра и гизмо сборщика генов -->
+	<RGA_Inspect_FilledSlots>Заполнено слотов: {0}/{1}</RGA_Inspect_FilledSlots>
+
+	<RGA_Gizmo_EjectGenepacks_Label>Извлечь генопаки</RGA_Gizmo_EjectGenepacks_Label>
+	<RGA_Gizmo_EjectGenepacks_Desc>Извлекает дубликаты генопаков из генбанков для удобной продажи. Также позволяет выбросить косметические или комбинированные генопаки.</RGA_Gizmo_EjectGenepacks_Desc>
+	<RGA_Menu_EjectDuplicates>Извлечь дубликаты</RGA_Menu_EjectDuplicates>
+	<RGA_Menu_EjectCosmetic>Извлечь косметические</RGA_Menu_EjectCosmetic>
+	<RGA_Menu_EjectCombined>Извлечь комбинированные</RGA_Menu_EjectCombined>
+
+	<RGA_Msg_NoDuplicateGenepacks>Дубликаты генопаков не найдены.</RGA_Msg_NoDuplicateGenepacks>
+	<RGA_Msg_NoCosmeticGenepacks>Косметические генопаки не найдены.</RGA_Msg_NoCosmeticGenepacks>
+	<RGA_Msg_NoCombinedGenepacks>Комбинированные генопаки не найдены.</RGA_Msg_NoCombinedGenepacks>
+	<RGA_Msg_EjectedGenepacks>Извлечено генопаков: {0}.</RGA_Msg_EjectedGenepacks>
+
+	<RGA_Gizmo_ViewLibrary_Label>Библиотека генов</RGA_Gizmo_ViewLibrary_Label>
+	<RGA_Gizmo_ViewLibrary_Desc>Открыть библиотеку генов и настроить игнорируемые гены.</RGA_Gizmo_ViewLibrary_Desc>
+
+	<!-- Окно библиотеки генов -->
+	<RGA_Library_Title>Библиотека генов</RGA_Library_Title>
+	<RGA_Library_Btn_Cancel>Отмена</RGA_Library_Btn_Cancel>
+	<RGA_Library_Btn_Ignore>Игнорировать</RGA_Library_Btn_Ignore>
+	<RGA_Library_Btn_Allow>Разрешить</RGA_Library_Btn_Allow>
+	<RGA_Library_Btn_Visibility>Видимость</RGA_Library_Btn_Visibility>
+	<RGA_Library_Btn_SaveAndClose>Сохранить и закрыть</RGA_Library_Btn_SaveAndClose>
+
+	<!-- Категории в библиотеке -->
+	<RGA_Library_Filter_Cosmetic>Косметические</RGA_Library_Filter_Cosmetic>
+	<RGA_Library_Filter_Positive>Положительные</RGA_Library_Filter_Positive>
+	<RGA_Library_Filter_Negative>Отрицательные</RGA_Library_Filter_Negative>
+	<RGA_Library_Filter_Archite>Архит-гены</RGA_Library_Filter_Archite>
+	<RGA_Library_Filter_All>Все</RGA_Library_Filter_All>
+
+	<!-- Фильтры видимости в библиотеке -->
+	<RGA_Library_Vis_ShowAll>Показать все гены</RGA_Library_Vis_ShowAll>
+	<RGA_Library_Vis_HideAcquired>Скрыть полностью собранные</RGA_Library_Vis_HideAcquired>
+	<RGA_Library_Vis_HideAcquiredAndPartial>Скрыть собранные и частичные</RGA_Library_Vis_HideAcquiredAndPartial>
+	<RGA_Library_Vis_HideIgnored>Скрыть игнорируемые</RGA_Library_Vis_HideIgnored>
+	<RGA_Library_Vis_HideAcquiredAndIgnored>Скрыть собранные и игнорируемые</RGA_Library_Vis_HideAcquiredAndIgnored>
+	<RGA_Library_Vis_HideAll>Скрыть собранные, частичные и игнорируемые</RGA_Library_Vis_HideAll>
+</LanguageData>

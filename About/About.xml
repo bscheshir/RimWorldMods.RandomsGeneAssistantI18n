@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>Random's Gene Assistant (i18n)</name>
+	<author>BSCheshir</author>
+	<packageId>BSCheshir.RandomsGeneAssistantI18n</packageId>
+	<supportedVersions>
+		<li>1.6</li>
+		<li>1.7</li>
+	</supportedVersions>
+	<modDependencies>
+		<li>
+			<packageId>Ludeon.RimWorld.Biotech</packageId>
+			<displayName>Biotech</displayName>
+		</li>
+		<li>
+			<packageId>brrainz.harmony</packageId>
+			<displayName>Harmony</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+			<downloadUrl>https://github.com</downloadUrl>
+		</li>
+	</modDependencies>
+	<loadAfter>
+		<li>Ludeon.RimWorld</li>
+		<li>Ludeon.RimWorld.Biotech</li>
+		<li>brrainz.harmony</li>
+		<li>void.charactereditor</li>
+		<li>danielwedemeyer.generipper</li>
+		<li>hobtook.tradeui</li>
+	</loadAfter>
+	<incompatibleWith>
+		<li>rimworld.randomcoughdrop.geneassistant</li>
+	</incompatibleWith>
+	<description>
+		<![CDATA[
+Multi-version (1.6 / 1.7) and localized edition of Random's Gene Assistant.
+
+Features:
+- Color-coded gene backgrounds (green = standalone pack in bank, yellow = in mixed pack, red = missing, gray = ignored).
+- Gene Library window on the Gene Assembler to browse, filter, and ignore/allow genes by category.
+- Eject gizmo on the Gene Assembler to quickly drop duplicate, cosmetic, or combined genepacks from connected banks.
+- Counter of filled and total genepack slots in the Gene Assembler inspect pane.
+- Smart genepack sorting (singles first, ordered by complexity and metabolic impact).
+- Option to prevent selling genepacks directly from powered genebanks.
+- Built-in compatibility with Character Editor, Generipper, and Trade UI Revisited.
+
+Changes over the original mod:
+- Full localization support (English and Russian included).
+- Multi-targeting for RimWorld 1.6 (.NET Framework 4.7.2) and RimWorld 1.7 (.NET 10 / Waylith Engine).
+- Added null-safety checks for empty or modded genepacks and containers.
+- Archite genes are no longer treated as cosmetic genes.
+
+-----------------------------------------
+Credits:
+- Original mod created by RandomCoughdrop:
+  https://steamcommunity.com/sharedfiles/filedetails/?id=2882497271
+- RimWorld 1.7 compatibility fixes inspired by sasalx's port:
+  https://steamcommunity.com/sharedfiles/filedetails/?id=3832863849
+- Earlier localized implementation by Takagami_Fuyu — for recognizing that the original author was not interested in supporting translations:
+  https://steamcommunity.com/sharedfiles/filedetails/?id=3154577196
+-----------------------------------------
+
+Мультиверсионная (1.6 / 1.7) и локализованная версия мода Random's Gene Assistant.
+
+Возможности:
+- Цветовая подсветка генов (зелёный — есть одиночный генопак, жёлтый — есть в комбинированном паке, красный — отсутствует, серый — игнорируется).
+- Окно «Библиотека генов» на сборщике генов с фильтрацией и массовым игнорированием по категориям.
+- Кнопка выброса генопаков из подключённых генбанков (дубликаты, косметические или комбинированные).
+- Отображение заполненных и общих слотов генбанков в панели осмотра сборщика генов.
+- Умная сортировка генопаков (одиночные первыми, далее по сложности и метаболизму).
+- Защита от случайной продажи генопаков напрямую из генбанков.
+- Совместимость с Character Editor, Generipper и Trade UI Revisited.
+
+Изменения относительно оригинала:
+- Вынесены все строки интерфейса в файлы локализации (английский и русский).
+- Поддержка RimWorld 1.6 и RimWorld 1.7.
+- Добавлены проверки на null для пустых генопаков и контейнеров.
+- Архит-гены больше не считаются косметическими.
+
+-----------------------------------------
+Благодарности:
+- Оригинальный мод от RandomCoughdrop:
+  https://steamcommunity.com/sharedfiles/filedetails/?id=2882497271
+- Адаптация под RimWorld 1.7 вдохновлена портом от sasalx:
+  https://steamcommunity.com/sharedfiles/filedetails/?id=3832863849
+- Ранее была реализация от Takagami_Fuyu — за понимание того, что автор оригинала не заинтересован в содействии переводам:
+  https://steamcommunity.com/sharedfiles/filedetails/?id=3154577196
+-----------------------------------------
+Supported Languages:
+- [EN] English
+- [RU] Russian / Русский
+-----------------------------------------
+Source Code / Исходный код:
+https://github.com/bscheshir/RimWorldMods.RandomsGeneAssistantI18n
+-----------------------------------------
+
+]]>
+	</description>
+</ModMetaData>

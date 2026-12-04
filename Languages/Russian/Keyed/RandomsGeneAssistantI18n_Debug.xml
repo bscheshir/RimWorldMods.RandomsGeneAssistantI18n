@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<RGA_Log_CharacterEditorMethodNotFound>[RandomsGeneAssistantI18n] Мод Character Editor активен, но метод RaceTool.CanHaveChangedBodySize не найден.</RGA_Log_CharacterEditorMethodNotFound>
+	<RGA_Log_GeneripperMethodNotFound>[RandomsGeneAssistantI18n] Мод Generipper активен, но метод Dialog_SelectGene.DrawGeneBasics не найден.</RGA_Log_GeneripperMethodNotFound>
+	<RGA_Log_TradeUIMethodNotFound>[RandomsGeneAssistantI18n] Мод Trade UI Revisited активен, но метод Harmony_DialogTrade_FillMainRect.MyDrawTradableRow не найден.</RGA_Log_TradeUIMethodNotFound>
+</LanguageData>
