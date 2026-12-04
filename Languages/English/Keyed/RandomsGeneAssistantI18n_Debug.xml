@@ -4,5 +4,6 @@
 	<RGA_Log_GeneripperMethodNotFound>[RandomsGeneAssistantI18n] Generipper is active, but Dialog_SelectGene.DrawGeneBasics was not found.</RGA_Log_GeneripperMethodNotFound>
 	<RGA_Log_TradeUIMethodNotFound>[RandomsGeneAssistantI18n] Trade UI Revisited is active, but Harmony_DialogTrade_FillMainRect.MyDrawTradableRow was not found.</RGA_Log_TradeUIMethodNotFound>
 	<RGA_Log_GeneFabricationMethodNotFound>[RandomsGeneAssistantI18n] Gene Fabrication is active, but GenePicker.DrawGenes was not found.</RGA_Log_GeneFabricationMethodNotFound>
+	<RGA_Log_DubsMintMenusMethodNotFound>[RandomsGeneAssistantI18n] Dubs Mint Menus is active, but Patch_BillStack_DoListing.DoRow was not found.</RGA_Log_DubsMintMenusMethodNotFound>
 	<RGA_Library_BiotechCheck>gene library</RGA_Library_BiotechCheck>
 </LanguageData>

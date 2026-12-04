@@ -27,6 +27,7 @@
 		<li>danielwedemeyer.generipper</li>
 		<li>hobtook.tradeui</li>
 		<li>amch.eragon.hcgenefabrication</li>
+		<li>dubwise.dubsmintmenus</li>
 	</loadAfter>
 	<incompatibleWith>
 		<li>rimworld.randomcoughdrop.geneassistant</li>
@@ -42,9 +43,10 @@ Features:
 - Counter of filled and total genepack slots in the Gene Assembler inspect pane.
 - Smart genepack sorting (singles first, ordered by complexity and metabolic impact).
 - Option to prevent selling genepacks directly from powered genebanks.
-- Built-in compatibility with Character Editor, Generipper, Trade UI Revisited, and Gene Fabrication.
+- Built-in compatibility with Character Editor, Generipper, Trade UI Revisited, Gene Fabrication, and Dubs Mint Menus.
 
 Changes over the original mod:
+- Added compatibility with Gene Fabrication and Dubs Mint Menus.
 - Full localization support (English and Russian included).
 - Multi-targeting for RimWorld 1.6 (.NET Framework 4.7.2) and RimWorld 1.7 (.NET 10 / Waylith Engine).
 - Added null-safety checks for empty or modded genepacks and containers.
@@ -69,9 +71,10 @@ Credits:
 - Отображение заполненных и общих слотов генбанков в панели осмотра сборщика генов.
 - Умная сортировка генопаков (одиночные первыми, далее по сложности и метаболизму).
 - Защита от случайной продажи генопаков напрямую из генбанков.
-- Совместимость с Character Editor, Generipper, Trade UI Revisited и Gene Fabrication.
+- Совместимость с Character Editor, Generipper, Trade UI Revisited, Gene Fabrication и Dubs Mint Menus.
 
 Изменения относительно оригинала:
+- Добавлена совместимость с Gene Fabrication и Dubs Mint Menus.
 - Вынесены все строки интерфейса в файлы локализации (английский и русский).
 - Поддержка RimWorld 1.6 и RimWorld 1.7.
 - Добавлены проверки на null для пустых генопаков и контейнеров.

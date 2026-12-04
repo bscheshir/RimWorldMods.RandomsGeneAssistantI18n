@@ -4,5 +4,6 @@
 	<RGA_Log_GeneripperMethodNotFound>[RandomsGeneAssistantI18n] Мод Generipper активен, но метод Dialog_SelectGene.DrawGeneBasics не найден.</RGA_Log_GeneripperMethodNotFound>
 	<RGA_Log_TradeUIMethodNotFound>[RandomsGeneAssistantI18n] Мод Trade UI Revisited активен, но метод Harmony_DialogTrade_FillMainRect.MyDrawTradableRow не найден.</RGA_Log_TradeUIMethodNotFound>
 	<RGA_Log_GeneFabricationMethodNotFound>[RandomsGeneAssistantI18n] Мод Gene Fabrication активен, но метод GenePicker.DrawGenes не найден.</RGA_Log_GeneFabricationMethodNotFound>
+	<RGA_Log_DubsMintMenusMethodNotFound>[RandomsGeneAssistantI18n] Мод Dubs Mint Menus активен, но метод Patch_BillStack_DoListing.DoRow не найден.</RGA_Log_DubsMintMenusMethodNotFound>
 	<RGA_Library_BiotechCheck>библиотека генов</RGA_Library_BiotechCheck>
 </LanguageData>

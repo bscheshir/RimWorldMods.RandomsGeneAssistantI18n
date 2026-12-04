@@ -58,6 +58,18 @@ namespace RandomsGeneAssistantI18n.Compatibility
             }
         }
 
+        public static bool TryGetGeneForRecipe(RecipeDef recipe, out GeneDef gene)
+        {
+            gene = null;
+            if (recipe == null)
+            {
+                return false;
+            }
+
+            EnsureCacheInitialized();
+            return GeneByRecipe.TryGetValue(recipe, out gene);
+        }
+
         private static void EnsureCacheInitialized()
         {
             if (cacheInitialized)
@@ -128,13 +140,7 @@ namespace RandomsGeneAssistantI18n.Compatibility
 
         public static void Bill_DoInterface_Prefix(Bill __instance)
         {
-            if (__instance?.recipe == null)
-            {
-                return;
-            }
-
-            EnsureCacheInitialized();
-            if (GeneByRecipe.TryGetValue(__instance.recipe, out GeneDef gene))
+            if (__instance?.recipe != null && TryGetGeneForRecipe(__instance.recipe, out GeneDef gene))
             {
                 activeGeneBill = __instance;
                 activeGeneBillDef = gene;
