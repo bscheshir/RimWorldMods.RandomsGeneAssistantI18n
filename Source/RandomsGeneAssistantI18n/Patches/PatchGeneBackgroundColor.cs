@@ -20,9 +20,9 @@ namespace RandomsGeneAssistantI18n.Patches
 
         [HarmonyPatch("DrawGeneBasics")]
         [HarmonyPrefix]
-        public static void DrawGeneBasics_Prefix(Gene gene, Rect geneRect, GeneType geneType, ref bool doBackground, bool clickable, bool overridden)
+        public static void DrawGeneBasics_Prefix(GeneDef gene, Rect geneRect, GeneType geneType, ref bool doBackground, bool clickable, bool overridden)
         {
-            if (doBackground && gene != null && GeneBackgroundRenderer.TryDrawGeneDefBackground(gene.def, geneRect))
+            if (doBackground && gene != null && GeneBackgroundRenderer.TryDrawGeneDefBackground(gene, geneRect))
             {
                 doBackground = false;
             }
