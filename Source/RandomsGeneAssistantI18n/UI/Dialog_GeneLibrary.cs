@@ -30,7 +30,7 @@ namespace RandomsGeneAssistantI18n.UI
 
         public override void PostOpen()
         {
-            if (!ModLister.CheckBiotech("gene library"))
+            if (!ModLister.CheckBiotech("RGA_Library_BiotechCheck".Translate()))
             {
                 Close(false);
                 return;

@@ -3,4 +3,5 @@
 	<RGA_Log_CharacterEditorMethodNotFound>[RandomsGeneAssistantI18n] Character Editor is active, but RaceTool.CanHaveChangedBodySize was not found.</RGA_Log_CharacterEditorMethodNotFound>
 	<RGA_Log_GeneripperMethodNotFound>[RandomsGeneAssistantI18n] Generipper is active, but Dialog_SelectGene.DrawGeneBasics was not found.</RGA_Log_GeneripperMethodNotFound>
 	<RGA_Log_TradeUIMethodNotFound>[RandomsGeneAssistantI18n] Trade UI Revisited is active, but Harmony_DialogTrade_FillMainRect.MyDrawTradableRow was not found.</RGA_Log_TradeUIMethodNotFound>
+	<RGA_Library_BiotechCheck>gene library</RGA_Library_BiotechCheck>
 </LanguageData>
