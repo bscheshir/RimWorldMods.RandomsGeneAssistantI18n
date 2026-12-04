@@ -22,6 +22,7 @@ namespace RandomsGeneAssistantI18n
             PatchCharacterEditor.HandlePatch(harmony);
             PatchGeneFabrication.HandlePatch(harmony);
             PatchDubsMintMenus.HandlePatch(harmony);
+            PatchNiceBillTab.HandlePatch(harmony);
         }
 
         public override void DoSettingsWindowContents(Rect inRect)

@@ -5,5 +5,6 @@
 	<RGA_Log_TradeUIMethodNotFound>[RandomsGeneAssistantI18n] Trade UI Revisited is active, but Harmony_DialogTrade_FillMainRect.MyDrawTradableRow was not found.</RGA_Log_TradeUIMethodNotFound>
 	<RGA_Log_GeneFabricationMethodNotFound>[RandomsGeneAssistantI18n] Gene Fabrication is active, but GenePicker.DrawGenes was not found.</RGA_Log_GeneFabricationMethodNotFound>
 	<RGA_Log_DubsMintMenusMethodNotFound>[RandomsGeneAssistantI18n] Dubs Mint Menus is active, but Patch_BillStack_DoListing.DoRow was not found.</RGA_Log_DubsMintMenusMethodNotFound>
+	<RGA_Log_NiceBillTabMethodNotFound>[RandomsGeneAssistantI18n] Nice Bill Tab is active, but TabBillsDrawer preview methods were not found.</RGA_Log_NiceBillTabMethodNotFound>
 	<RGA_Library_BiotechCheck>gene library</RGA_Library_BiotechCheck>
 </LanguageData>
